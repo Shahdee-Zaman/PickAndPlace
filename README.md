@@ -3,7 +3,7 @@
 A PyBullet simulation project demonstrating robotic pick-and-place operations using the Franka Panda robotic arm.
 
 <video width="720" controls>
-  <source src="https://github.com/Shahdee-Zaman/PickAndPlace/blob/main/roboarm_demo.mp4" type="video/mp4">
+  <source src="https://raw.githubusercontent.com/Shahdee-Zaman/PickAndPlace/main/roboarm_demo.mp4" type="video/mp4">
   Video playback not supported. See `roboarm_demo.mp4` in the repository.
 </video>
 
